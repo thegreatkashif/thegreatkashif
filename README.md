@@ -7,7 +7,7 @@ I’m Kashif, a computer science student building tools for network monitoring a
 **[Repowise #7516](https://github.com/repowise-dev/repowise/pull/7516) · Merged**<br>
 I fixed a bug that could inflate code coverage from 50% to 100% when combining reports. The calculation now counts each executable line once.
 
-**More pull requests** &nbsp; · &nbsp; [tqdm](https://github.com/tqdm/tqdm/pull/1994) for large Python ranges &nbsp; · &nbsp; [kwait](https://github.com/avneetbansal-aws/kwait/pull/53) for Kubernetes sidecar readiness &nbsp; · &nbsp; [OWASP](https://github.com/OWASP/owasp-istg/pull/57) for the IoT testing guide
+**More pull requests** &nbsp; · &nbsp; [tqdm](https://github.com/tqdm/tqdm/pull/1994) for large ranges &nbsp; · &nbsp; [kwait](https://github.com/avneetbansal-aws/kwait/pull/53) for sidecar readiness &nbsp; · &nbsp; [OWASP](https://github.com/OWASP/owasp-istg/pull/57) for IoT testing
 
 ### Selected projects
 
