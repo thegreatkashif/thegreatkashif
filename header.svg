@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="250" viewBox="0 0 1100 250">
+<title>Mohammad Kashif Rather</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#091322"/><stop offset="1" stop-color="#102640"/></linearGradient>
+<linearGradient id="wave"><stop stop-color="#508ffb" stop-opacity="0"/><stop offset=".47" stop-color="#549dff"/><stop offset="1" stop-color="#54ffd2"/></linearGradient>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#8ccfff" opacity=".2"/></pattern>
+<clipPath id="box"><rect width="1100" height="250" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#box)">
+<rect width="1100" height="250" fill="url(#bg)"/>
+<rect x="640" width="460" height="250" fill="url(#dots)"/>
+<g fill="none" stroke="url(#wave)" stroke-width="1.45">
+<path d="M590 172 C740 170 734 4 844 52 S988 212 1140 8"/>
+<path d="M590 174 C740 173 734 8 844 55 S988 207 1140 13"/>
+<path d="M590 176 C740 176 734 12 844 58 S988 202 1140 18"/>
+<path d="M590 178 C740 179 734 16 844 61 S988 197 1140 23"/>
+<path d="M590 180 C740 182 734 20 844 64 S988 192 1140 28"/>
+<path d="M590 182 C740 185 734 24 844 67 S988 187 1140 33"/>
+<path d="M590 184 C740 188 734 28 844 70 S988 182 1140 38"/>
+<path d="M590 186 C740 191 734 32 844 73 S988 177 1140 43"/>
+<path d="M590 188 C740 194 734 36 844 76 S988 172 1140 48"/>
+<path d="M590 190 C740 197 734 40 844 79 S988 167 1140 53"/>
+<path d="M590 192 C740 200 734 44 844 82 S988 162 1140 58"/>
+<path d="M590 194 C740 203 734 48 844 85 S988 157 1140 63"/>
+<path d="M590 196 C740 206 734 52 844 88 S988 152 1140 68"/>
+<path d="M590 198 C740 209 734 56 844 91 S988 147 1140 73"/>
+<path d="M590 200 C740 212 734 60 844 94 S988 142 1140 78"/>
+<path d="M590 202 C740 215 734 64 844 97 S988 137 1140 83"/>
+<path d="M590 204 C740 218 734 68 844 100 S988 132 1140 88"/>
+<path d="M590 206 C740 221 734 72 844 103 S988 127 1140 93"/>
+<path d="M590 208 C740 224 734 76 844 106 S988 122 1140 98"/>
+<path d="M590 210 C740 227 734 80 844 109 S988 117 1140 103"/>
+<path d="M590 212 C740 230 734 84 844 112 S988 112 1140 108"/>
+<path d="M590 214 C740 233 734 88 844 115 S988 107 1140 113"/>
+<path d="M590 216 C740 236 734 92 844 118 S988 102 1140 118"/>
+<path d="M590 218 C740 239 734 96 844 121 S988 97 1140 123"/>
+<path d="M590 220 C740 242 734 100 844 124 S988 92 1140 128"/>
+<path d="M590 222 C740 245 734 104 844 127 S988 87 1140 133"/>
+<path d="M590 224 C740 248 734 108 844 130 S988 82 1140 138"/>
+<path d="M590 226 C740 251 734 112 844 133 S988 77 1140 143"/>
+<path d="M590 228 C740 254 734 116 844 136 S988 72 1140 148"/>
+<path d="M590 230 C740 257 734 120 844 139 S988 67 1140 153"/>
+<path d="M590 232 C740 260 734 124 844 142 S988 62 1140 158"/>
+<path d="M590 234 C740 263 734 128 844 145 S988 57 1140 163"/>
+<path d="M590 236 C740 266 734 132 844 148 S988 52 1140 168"/>
+<path d="M590 238 C740 269 734 136 844 151 S988 47 1140 173"/>
+<path d="M590 240 C740 272 734 140 844 154 S988 42 1140 178"/>
+<path d="M590 242 C740 275 734 144 844 157 S988 37 1140 183"/>
+<path d="M590 244 C740 278 734 148 844 160 S988 32 1140 188"/>
+<path d="M590 246 C740 281 734 152 844 163 S988 27 1140 193"/>
+<path d="M590 248 C740 284 734 156 844 166 S988 22 1140 198"/>
+<path d="M590 250 C740 287 734 160 844 169 S988 17 1140 203"/>
+<path d="M590 252 C740 290 734 164 844 172 S988 12 1140 208"/>
+<path d="M590 254 C740 293 734 168 844 175 S988 7 1140 213"/>
+</g>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="48" y="63" font-family="monospace" font-size="21" fill="#60ecd3">&gt;_ @thegreatkashif</text>
+<text x="45" y="137" font-size="46" font-weight="700" letter-spacing="-1.5" fill="#f4f8ff">Mohammad Kashif Rather</text>
+<text x="48" y="190" font-size="24" fill="#b9cde3">Network security  /  Systems  /  Open source</text>
+</g></g></svg>
