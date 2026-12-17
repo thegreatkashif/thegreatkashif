@@ -1,20 +1,20 @@
-![Mohammad Kashif Rather — Network security and systems](./header.svg)
+![Mohammad Kashif Rather · Python developer and open source contributor](./header.svg)
 
-I’m Kashif, a computer science student building tools for network security and self-hosted infrastructure. I work with Python, Linux, FastAPI, Docker and ESP32 boards.
+I’m Kashif, a computer science student building tools for network monitoring and self-hosted infrastructure. I use Python and FastAPI on Linux, Docker in my homelab, and ESP32 boards for wireless sensing.
 
-### Projects
+### Open source
 
-| Project | What it does |
-| :--- | :--- |
-| [**EYE**](https://github.com/thegreatkashif/eye-osint) | Organizes case notes, source URLs, timestamps and file hashes in a self-hosted workspace. |
-| [**KASHIFCLOUD**](https://github.com/thegreatkashif/KASHIFCLOUD) | Brings Docker containers, system metrics and storage across local disks and a NAS into one homelab dashboard. |
-| [**DeauthGuard**](https://github.com/thegreatkashif/deauthguard) | Uses an ESP32 to detect Wi-Fi deauthentication events in real time. |
+**[Repowise #7516](https://github.com/repowise-dev/repowise/pull/7516) · Merged**<br>
+I fixed a bug that could inflate code coverage from 50% to 100% when combining reports. The calculation now counts each executable line once.
 
-### Selected pull requests
+**More pull requests** &nbsp; · &nbsp; [tqdm](https://github.com/tqdm/tqdm/pull/1994) for large Python ranges &nbsp; · &nbsp; [kwait](https://github.com/avneetbansal-aws/kwait/pull/53) for Kubernetes sidecar readiness &nbsp; · &nbsp; [OWASP](https://github.com/OWASP/owasp-istg/pull/57) for the IoT testing guide
 
-- [**tqdm · #1994**](https://github.com/tqdm/tqdm/pull/1994) — Let a progress bar start when a range is too large for Python’s `len()`.
-- [**Repowise · #7516**](https://github.com/repowise-dev/repowise/pull/7516) — Fix a coverage calculation that reported two tested lines out of four as 100%.
-- [**kwait · #53**](https://github.com/avneetbansal-aws/kwait/pull/53) — Check Kubernetes sidecar readiness before blaming a readiness gate.
-- [**OWASP · #57**](https://github.com/OWASP/owasp-istg/pull/57) — Match the IoT Security Testing Guide’s navigation to its chapter headings.
+### Selected projects
 
-[Browse my repositories](https://github.com/thegreatkashif?tab=repositories) · [View all my pull requests](https://github.com/pulls?q=is%3Apr+author%3Athegreatkashif)
+<p align="center">
+  <a href="https://github.com/thegreatkashif/eye-osint"><img src="./eye.svg" width="32%" alt="EYE · Self-hosted evidence tracking"></a>
+  <a href="https://github.com/thegreatkashif/KASHIFCLOUD"><img src="./cloud.svg" width="32%" alt="Kashif Cloud · Homelab dashboard"></a>
+  <a href="https://github.com/thegreatkashif/SignalAtlas"><img src="./signal.svg" width="32%" alt="SignalAtlas · Wi-Fi mapping with GPS and ESP32"></a>
+</p>
+
+[All repositories](https://github.com/thegreatkashif?tab=repositories) &nbsp; · &nbsp; [Merged contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Athegreatkashif+-user%3Athegreatkashif&type=pullrequests)
