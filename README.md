@@ -1,31 +1,67 @@
-![Mohammad Kashif Rather · Python developer and open source contributor](./header.svg)
+![Mohammad Kashif Rather · Backend, networking and cybersecurity · Open source](./header.svg)
 
-I’m Kashif, a computer science student building tools for network monitoring and self-hosted infrastructure. I use Python and FastAPI on Linux, Docker in my homelab, and ESP32 boards for wireless sensing.
+## Hi, I'm Kashif.
 
-### Flagship project · [TextClinic](https://github.com/thegreatkashif/textclinic)
+Final-year B.Tech Computer Science student (2027), building backend systems, developer tools, and self-hosted network infrastructure. My interests are networking, cybersecurity, privacy-first software, and local AI. Open to remote software, infrastructure, and security engineering roles.
 
-**Find invisible Unicode characters. Clean text without losing its language.**
+[LinkedIn](https://www.linkedin.com/in/thegreatkashif/) · [Portfolio source](https://github.com/thegreatkashif/personal-portfolio) · [All repositories](https://github.com/thegreatkashif?tab=repositories)
 
-A dependency-free Python library and CLI for inspecting copied text, data and documents. Keep meaningful multilingual characters and emoji intact with conservative, opt-in cleanup.
+## Open-source contributions
 
-[GitHub](https://github.com/thegreatkashif/textclinic) · [PyPI](https://pypi.org/project/textclinic/) · `pip install textclinic`
+**500+ GitHub contributions in 2026** · verified on December 26, 2026. Contributions include commits, pull requests and other GitHub activity; these are not all upstream merges.
 
-### Open source
+### Merged upstream
 
-**[Repowise #7516](https://github.com/repowise-dev/repowise/pull/7516) · Merged**<br>
-I fixed a bug that could inflate code coverage from 50% to 100% when combining reports. The calculation now counts each executable line once.
+| Project | Contribution |
+| :--- | :--- |
+| [Python Typeshed #17303](https://github.com/python/typeshed/pull/17303) | Corrected the PyYAML composer type signature. |
+| [RepoWise #7516](https://github.com/repowise-dev/repowise/pull/7516) | Counted distinct executable lines across coverage reports, avoiding inflated coverage. |
+| [RepoWise #7561](https://github.com/repowise-dev/repowise/pull/7561) | Added support for Markdown reference link definitions in documentation drift checks. |
+| [Kwait #53](https://github.com/avneetbansal-aws/kwait/pull/53) | Improved native sidecar readiness handling. |
 
-**[Typeshed #17303](https://github.com/python/typeshed/pull/17303) · Merged**<br>
-Corrected the PyYAML `Composer.compose_node` type signature.
+### Open for maintainer review
 
-**More pull requests** &nbsp; · &nbsp; [tqdm](https://github.com/tqdm/tqdm/pull/1994) for large ranges &nbsp; · &nbsp; [kwait](https://github.com/avneetbansal-aws/kwait/pull/53) for sidecar readiness &nbsp; · &nbsp; [OWASP](https://github.com/OWASP/owasp-istg/pull/57) for IoT testing
+[Poetry #11381](https://github.com/python-poetry/poetry/pull/11381) — concurrent cache downloads · [urllib3 #5444](https://github.com/urllib3/urllib3/pull/5444) — header equality · [Arrow #1447](https://github.com/arrow-py/arrow/pull/1447) — DST fold preservation · [python-dotenv #790](https://github.com/theskumar/python-dotenv/pull/790) — invalid environment entries.
 
-### Selected projects
+[All upstream merged PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Athegreatkashif+-user%3Athegreatkashif&type=pullrequests) · [All pull requests](https://github.com/pulls?q=is%3Apr+author%3Athegreatkashif)
 
-<p align="center">
-  <a href="https://github.com/thegreatkashif/eye-osint"><img src="./eye.svg" width="32%" alt="EYE · Self-hosted evidence tracking"></a>
-  <a href="https://github.com/thegreatkashif/KASHIFCLOUD"><img src="./cloud.svg" width="32%" alt="Kashif Cloud · Homelab dashboard"></a>
-  <a href="https://github.com/thegreatkashif/SignalAtlas"><img src="./signal.svg" width="32%" alt="SignalAtlas · Wi-Fi mapping with GPS and ESP32"></a>
-</p>
+## Selected projects
 
-[All repositories](https://github.com/thegreatkashif?tab=repositories) &nbsp; · &nbsp; [Merged contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Athegreatkashif+-user%3Athegreatkashif&type=pullrequests)
+### Developer tools & local AI
+
+| Project | What it does |
+| :--- | :--- |
+| [**TextClinic**](https://github.com/thegreatkashif/textclinic) | Dependency-free Python library and CLI for Unicode inspection and selective cleanup. [PyPI v0.3.0](https://pypi.org/project/textclinic/0.3.0/) · [Live playground](https://thegreatkashif.github.io/textclinic/) |
+| [**Helpmate**](https://github.com/thegreatkashif/helpmate) | Offline document assistance, voice and writing on Windows/Android. [v2.0.1 release](https://github.com/thegreatkashif/helpmate/releases/tag/v2.0.1) (Windows packages; unsigned Android bundle). |
+| [**Wajeeha AI**](https://github.com/thegreatkashif/wajeeha-ai) | Self-hosted assistant with model routing, memory, planning and explicit confirmations for actions. |
+| [**EnvContract**](https://github.com/thegreatkashif/envcontract) | Validate required environment variables without printing their values. |
+| [**PasteVeil**](https://github.com/thegreatkashif/pasteveil) | Local browser-based masking of common credentials and personal-data patterns. [Demo](https://thegreatkashif.github.io/pasteveil/) |
+
+### Networking & infrastructure
+
+| Project | What it does |
+| :--- | :--- |
+| [**Pulse**](https://github.com/thegreatkashif/Pulse) | Self-hosted network observability: system metrics, host traffic and topology. |
+| [**Kashif Cloud**](https://github.com/thegreatkashif/KASHIFCLOUD) | Homelab dashboard for system metrics, storage, containers and automation. |
+| [**NetWhy**](https://github.com/thegreatkashif/netwhy) | Go CLI that explains connectivity, DNS, IPv6 and captive portal problems. |
+| [**EYE OSINT**](https://github.com/thegreatkashif/eye-osint) | Public-source research and evidence organization workspace. |
+
+## Recent tested changes
+
+December 26, 2026 — selected merged updates in my own repositories:
+
+- [Wajeeha AI #3](https://github.com/thegreatkashif/wajeeha-ai/pull/3) — honor configured local-model output limits.
+- [Pulse #1](https://github.com/thegreatkashif/Pulse/pull/1) — reproducible builds and offline synthetic CI.
+- [EnvContract #2](https://github.com/thegreatkashif/envcontract/pull/2) — prevent ignored value fragments from being reported as variable names.
+- [PasteVeil #2](https://github.com/thegreatkashif/pasteveil/pull/2) — improve masking of punctuation-containing credentials.
+- [KASHIFCLOUD #2](https://github.com/thegreatkashif/KASHIFCLOUD/pull/2) — consistent binary units for container memory.
+- [Portfolio #2](https://github.com/thegreatkashif/personal-portfolio/pull/2) — keyboard-accessible project navigation.
+- [Helpmate #14](https://github.com/thegreatkashif/helpmate/pull/14) — release integrity and offline testing guidance.
+
+## Technical interests
+
+- **Languages:** Python · Go · JavaScript / TypeScript · Dart
+- **Frameworks:** FastAPI · React / Next.js · Flutter
+- **Infrastructure:** Linux · Docker · GitHub Actions · PostgreSQL / SQLite · TCP/IP · DNS · defensive network monitoring
+
+I value reproducible tests, clear documentation, local-first software, and honest reporting of limitations.

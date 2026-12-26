@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img">
-<title>Mohammad Kashif Rather | Python developer and open source contributor</title>
+<title>Mohammad Kashif Rather | Backend, networking and cybersecurity · Open source</title>
 <defs>
 <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#091729"/><stop offset=".52" stop-color="#154562"/><stop offset=".84" stop-color="#f88564"/><stop offset="1" stop-color="#ffa958"/></linearGradient>
 <linearGradient id="fade"><stop stop-color="#081727"/><stop offset=".44" stop-color="#081727" stop-opacity=".97"/><stop offset=".78" stop-color="#081727" stop-opacity="0"/></linearGradient>
@@ -147,7 +147,7 @@
 <circle cx="676" cy="45" r="5" fill="#ffd08d"/>
 <text x="50" y="76" font-size="22" fill="#72ead1" font-weight="600" font-family="monospace">@thegreatkashif</text>
 <text x="48" y="152" font-size="48" fill="#f6fbff" font-weight="700" textLength="540" lengthAdjust="spacingAndGlyphs" letter-spacing="-1.7">Mohammad Kashif Rather</text>
-<text x="50" y="206" font-size="26" fill="#d1e7f5" font-weight="400" >Python developer  ·  Open source contributor</text>
+<text x="50" y="206" font-size="25" fill="#d1e7f5" font-weight="400" >Backend · Networking · Cybersecurity</text>
 <path d="M52 248H110" fill="none" stroke="#68e5d0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M125 248H144" fill="none" stroke="#ffb37c" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
 </g></svg>
