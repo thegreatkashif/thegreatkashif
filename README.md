@@ -2,9 +2,11 @@
 
 ## Hi, I'm Kashif.
 
-Final-year B.Tech Computer Science student (2027), building backend systems, developer tools, and self-hosted network infrastructure. My interests are networking, cybersecurity, privacy-first software, and local AI. Open to remote software, infrastructure, and security engineering roles.
+I build open-source tools that run on your own devices. [Helpmate](https://github.com/thegreatkashif/helpmate) helps you read documents offline, [netwhy](https://github.com/thegreatkashif/netwhy) diagnoses connection problems, and [TextClinic](https://thegreatkashif.github.io/textclinic/) finds invisible Unicode characters.
 
-[LinkedIn](https://www.linkedin.com/in/thegreatkashif/) · [Portfolio source](https://github.com/thegreatkashif/personal-portfolio) · [All repositories](https://github.com/thegreatkashif?tab=repositories)
+Final-year B.Tech Computer Science student (2027). Open to remote software, infrastructure, and security engineering roles.
+
+[LinkedIn](https://www.linkedin.com/in/thegreatkashif/) · [Portfolio](https://mohammadkashif.netlify.app/) · [Developer links](https://thegreatkashif.netlify.app/) · [All repositories](https://github.com/thegreatkashif?tab=repositories)
 
 ## Open-source contributions
 
@@ -32,8 +34,8 @@ Final-year B.Tech Computer Science student (2027), building backend systems, dev
 | Project | What it does |
 | :--- | :--- |
 | [**TextClinic**](https://github.com/thegreatkashif/textclinic) | Dependency-free Python library and CLI for Unicode inspection and selective cleanup. [PyPI v0.3.0](https://pypi.org/project/textclinic/0.3.0/) · [Live playground](https://thegreatkashif.github.io/textclinic/) |
-| [**Helpmate**](https://github.com/thegreatkashif/helpmate) | Offline document assistance, voice and writing on Windows/Android. [v2.0.1 release](https://github.com/thegreatkashif/helpmate/releases/tag/v2.0.1) (Windows packages; unsigned Android bundle). |
-| [**Wajeeha AI**](https://github.com/thegreatkashif/wajeeha-ai) | Self-hosted assistant with model routing, memory, planning and explicit confirmations for actions. |
+| [**Helpmate**](https://github.com/thegreatkashif/helpmate) | Offline document reading and OCR for English and Hindi on Windows and Android. [v2.0.1 release](https://github.com/thegreatkashif/helpmate/releases/tag/v2.0.1) (Windows packages; unsigned Android bundle). |
+| [**Wajeeha AI**](https://github.com/thegreatkashif/wajeeha-ai) | Self-hosted Linux assistant with push-to-talk, wake words, model routing and shell command confirmations. |
 | [**EnvContract**](https://github.com/thegreatkashif/envcontract) | Validate required environment variables without printing their values. |
 | [**PasteVeil**](https://github.com/thegreatkashif/pasteveil) | Local browser-based masking of common credentials and personal-data patterns. [Demo](https://thegreatkashif.github.io/pasteveil/) |
 
