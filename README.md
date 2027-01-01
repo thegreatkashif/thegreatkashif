@@ -10,7 +10,7 @@ Final-year B.Tech Computer Science student (2027). Open to remote software, infr
 
 ## Open-source contributions
 
-**500+ GitHub contributions in 2026** · verified on December 26, 2026. Contributions include commits, pull requests and other GitHub activity; these are not all upstream merges.
+**Four merged upstream pull requests** as of January 1, 2027. GitHub activity counts include commits, pull requests and other actions; they are not counts of merged upstream contributions.
 
 ### Merged upstream
 
@@ -23,7 +23,17 @@ Final-year B.Tech Computer Science student (2027). Open to remote software, infr
 
 ### Open for maintainer review
 
-[Poetry #11381](https://github.com/python-poetry/poetry/pull/11381) — concurrent cache downloads · [urllib3 #5444](https://github.com/urllib3/urllib3/pull/5444) — header equality · [Arrow #1447](https://github.com/arrow-py/arrow/pull/1447) — DST fold preservation · [python-dotenv #790](https://github.com/theskumar/python-dotenv/pull/790) — invalid environment entries.
+Selected open pull requests (not merged, checked January 1, 2027):
+
+| Project | Proposed change |
+| :--- | :--- |
+| [Vite #24646](https://github.com/vitejs/vite/pull/24646) | Suppress false dynamic-import warnings for optimized dependencies in custom cache directories. |
+| [Testify #2055](https://github.com/stretchr/testify/pull/2055) | Avoid panics when operands cannot both be converted for comparison assertions. |
+| [dateutil #1741](https://github.com/dateutil/dateutil/pull/1741) | Return a consistent ValueError for out-of-range recurrence-rule end dates. |
+| [Poetry #11381](https://github.com/python-poetry/poetry/pull/11381) | Isolate concurrent artifact downloads. |
+| [urllib3 #5444](https://github.com/urllib3/urllib3/pull/5444) | Correct header equality with strings and bytes. |
+| [Arrow #1447](https://github.com/arrow-py/arrow/pull/1447) | Preserve fold during repeated daylight-saving hours. |
+| [python-dotenv #790](https://github.com/theskumar/python-dotenv/pull/790) | Report invalid environment entries without a traceback. |
 
 [All upstream merged PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Athegreatkashif+-user%3Athegreatkashif&type=pullrequests) · [All pull requests](https://github.com/pulls?q=is%3Apr+author%3Athegreatkashif)
 
@@ -36,6 +46,9 @@ Final-year B.Tech Computer Science student (2027). Open to remote software, infr
 | [**TextClinic**](https://github.com/thegreatkashif/textclinic) | Dependency-free Python library and CLI for Unicode inspection and selective cleanup. [PyPI v0.3.0](https://pypi.org/project/textclinic/0.3.0/) · [Live playground](https://thegreatkashif.github.io/textclinic/) |
 | [**Helpmate**](https://github.com/thegreatkashif/helpmate) | Offline document reading and OCR for English and Hindi on Windows and Android. [v2.0.1 release](https://github.com/thegreatkashif/helpmate/releases/tag/v2.0.1) (Windows packages; unsigned Android bundle). |
 | [**Wajeeha AI**](https://github.com/thegreatkashif/wajeeha-ai) | Self-hosted Linux assistant with push-to-talk, wake words, model routing and shell command confirmations. |
+| [**AgentCallGate**](https://github.com/thegreatkashif/agentcallgate) | Offline Python helper for typed tool-call validation and one-use, expiring approvals. |
+| [**RelayInvariant**](https://github.com/thegreatkashif/relayinvariant) | Language-independent CLI that identifies the first checkpoint where JSON data changes. |
+| [**CommitRoast**](https://github.com/thegreatkashif/commitroast) | Offline Git working-tree statistics with a playful chaos score and developer jokes. |
 | [**EnvContract**](https://github.com/thegreatkashif/envcontract) | Validate required environment variables without printing their values. |
 | [**PasteVeil**](https://github.com/thegreatkashif/pasteveil) | Local browser-based masking of common credentials and personal-data patterns. [Demo](https://thegreatkashif.github.io/pasteveil/) |
 
@@ -50,15 +63,11 @@ Final-year B.Tech Computer Science student (2027). Open to remote software, infr
 
 ## Recent tested changes
 
-December 26, 2026 — selected merged updates in my own repositories:
+Selected merged updates in my own repositories (December 29–30, 2026):
 
-- [Wajeeha AI #3](https://github.com/thegreatkashif/wajeeha-ai/pull/3) — honor configured local-model output limits.
-- [Pulse #1](https://github.com/thegreatkashif/Pulse/pull/1) — reproducible builds and offline synthetic CI.
-- [EnvContract #2](https://github.com/thegreatkashif/envcontract/pull/2) — prevent ignored value fragments from being reported as variable names.
-- [PasteVeil #2](https://github.com/thegreatkashif/pasteveil/pull/2) — improve masking of punctuation-containing credentials.
-- [KASHIFCLOUD #2](https://github.com/thegreatkashif/KASHIFCLOUD/pull/2) — consistent binary units for container memory.
-- [Portfolio #2](https://github.com/thegreatkashif/personal-portfolio/pull/2) — keyboard-accessible project navigation.
-- [Helpmate #14](https://github.com/thegreatkashif/helpmate/pull/14) — release integrity and offline testing guidance.
+- [AgentCallGate #2](https://github.com/thegreatkashif/agentcallgate/pull/2) — reject invalid Unicode scalar strings in tool arguments.
+- [CommitRoast #2](https://github.com/thegreatkashif/commitroast/pull/2) — honor the chosen repository when inherited Git variables select another checkout.
+- [RelayInvariant #1](https://github.com/thegreatkashif/relayinvariant/pull/1) — handle report write failures and support a version flag.
 
 ## Technical interests
 
